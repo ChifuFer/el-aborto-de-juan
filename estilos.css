@@ -1,0 +1,47 @@
+body { font-family: Arial, sans-serif;
+    background-color: #ff6600;
+    margin: 0;
+    padding: 20px;}
+   
+header {
+   
+    padding: 10px 0;
+    text-align: center;
+    color: #fff;
+    position:relative;
+   
+}
+h1 {
+  
+    margin: 0;
+}
+nav {
+  
+    margin: 20px 0;
+  
+}
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+   
+}
+img{
+    width: 100px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+
+section {
+    background-color: #ffd900;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.8em;
+}
